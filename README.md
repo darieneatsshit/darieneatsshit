@@ -1,2 +1,2 @@
-# darieneatsshit.github.io
+# Cheeseburgers rated
 I eat, photograph, and rate Cheeseburgers I eat.
